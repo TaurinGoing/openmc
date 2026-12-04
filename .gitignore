@@ -110,3 +110,12 @@ CMakeSettings.json
 
 # Python pickle files
 *.pkl
+
+# ignored large files for NUCE525
+*.h5
+*.hdf5
+*.data
+gmon.out
+build/
+results/
+data/
